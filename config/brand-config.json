@@ -1,0 +1,58 @@
+{
+  "brand": {
+    "name": "Senticor",
+    "tagline": "Sovereign Intelligence Platform",
+    "website": "https://www.senticor.runs.onstackit.cloud",
+    "colors": {
+      "primary": {
+        "dark": "#1a1a1a",
+        "light": "#ffffff"
+      },
+      "accent": {
+        "amber": "#fef3c7",
+        "yellow": "#fbbf24"
+      },
+      "text": {
+        "light": "#ffffff",
+        "muted": "#9ca3af"
+      },
+      "background": {
+        "dark": "#0a0a0a",
+        "card": "#1f1f1f"
+      }
+    },
+    "typography": {
+      "heading": {
+        "family": "Inter, system-ui, sans-serif",
+        "weight": 700,
+        "sizes": {
+          "h1": 48,
+          "h2": 36,
+          "h3": 24
+        }
+      },
+      "body": {
+        "family": "Inter, system-ui, sans-serif",
+        "weight": 400,
+        "size": 16
+      }
+    },
+    "layout": {
+      "borderRadius": "0.5rem",
+      "padding": {
+        "small": 16,
+        "medium": 32,
+        "large": 64
+      },
+      "watermark": {
+        "position": "bottom-right",
+        "offset": {
+          "x": 32,
+          "y": 32
+        },
+        "opacity": 0.6,
+        "scale": 0.15
+      }
+    }
+  }
+}

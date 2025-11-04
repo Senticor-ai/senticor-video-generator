@@ -1,0 +1,90 @@
+{
+  "demos": {
+    "15s-teaser": {
+      "name": "Senticor 15s LinkedIn Teaser",
+      "duration": 15,
+      "platform": "linkedin",
+      "aspectRatio": "1:1",
+      "resolution": {
+        "width": 1080,
+        "height": 1080
+      },
+      "segments": [
+        {
+          "id": "intro",
+          "type": "title-card",
+          "asset": "intro-card.png",
+          "duration": 2,
+          "text": "Senticor\nSovereign Intelligence Platform",
+          "style": "dark-theme"
+        },
+        {
+          "id": "user-prompt",
+          "type": "screen-recording",
+          "asset": "clip1-user-prompt.mp4",
+          "duration": 3,
+          "trim": {
+            "start": 0,
+            "end": 3
+          },
+          "overlay": {
+            "text": "Step 1: User describes task",
+            "position": "bottom",
+            "style": "subtitle"
+          }
+        },
+        {
+          "id": "honeycomb-create",
+          "type": "screen-recording",
+          "asset": "clip2-honeycomb-create.mp4",
+          "duration": 3,
+          "overlay": {
+            "text": "AI creates knowledge graph",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "tools-action",
+          "type": "screen-recording",
+          "asset": "clip3-tools-in-action.mp4",
+          "duration": 3,
+          "overlay": {
+            "text": "Fetches data with MCP tools",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "graph-viz",
+          "type": "screen-recording",
+          "asset": "clip4-graph-viz.mp4",
+          "duration": 2,
+          "overlay": {
+            "text": "Complete knowledge graph",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "outro",
+          "type": "title-card",
+          "asset": "outro-card.png",
+          "duration": 2,
+          "text": "AI that shows its work\nsenticor.runs.onstackit.cloud",
+          "style": "dark-theme-cta"
+        }
+      ],
+      "transitions": {
+        "type": "fade",
+        "duration": 0.3
+      },
+      "branding": {
+        "watermark": "logo-watermark.png",
+        "position": "bottom-right",
+        "opacity": 0.6
+      },
+      "audio": {
+        "music": "background-ambient.mp3",
+        "volume": 0.3
+      }
+    }
+  }
+}

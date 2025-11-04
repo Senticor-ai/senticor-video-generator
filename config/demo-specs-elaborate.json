@@ -1,0 +1,312 @@
+{
+  "demos": {
+    "60s-complete-story": {
+      "name": "Senticor Complete Story - 60s Demo",
+      "description": "Full user journey: From problem to solution, showing all 8 key steps",
+      "duration": 60,
+      "platform": "linkedin",
+      "aspectRatio": "1:1",
+      "resolution": {
+        "width": 1080,
+        "height": 1080
+      },
+      "segments": [
+        {
+          "id": "intro",
+          "type": "title-card",
+          "asset": "intro-complete.png",
+          "duration": 3,
+          "text": [
+            "AI That Shows Its Work",
+            "Senticor Demo"
+          ],
+          "style": "bold-intro",
+          "background": "dark-gradient"
+        },
+        {
+          "id": "problem-statement",
+          "type": "title-card",
+          "asset": "problem-card.png",
+          "duration": 3,
+          "text": [
+            "The Challenge:",
+            "34 Integration Projects",
+            "Legal Research Required",
+            "Full Audit Trail Needed"
+          ],
+          "style": "problem-highlight"
+        },
+        {
+          "id": "step1-start",
+          "type": "screen-recording",
+          "asset": "clip1-project-start.mp4",
+          "duration": 6,
+          "overlay": {
+            "badge": "Step 1",
+            "text": "User describes complex task",
+            "position": "top",
+            "animation": "slide-in"
+          }
+        },
+        {
+          "id": "step2-honeycomb",
+          "type": "screen-recording",
+          "asset": "clip2-ai-suggests-graph.mp4",
+          "duration": 5,
+          "overlay": {
+            "badge": "Step 2",
+            "text": "AI proactively creates knowledge graph",
+            "position": "top"
+          }
+        },
+        {
+          "id": "step3-fetch",
+          "type": "screen-recording",
+          "asset": "clip3-fetch-data.mp4",
+          "duration": 6,
+          "overlay": {
+            "badge": "Step 3",
+            "text": "Fetches press release from official source",
+            "position": "top",
+            "highlight": "URL citation"
+          }
+        },
+        {
+          "id": "step4-legal",
+          "type": "screen-recording",
+          "asset": "clip4-legal-research.mp4",
+          "duration": 6,
+          "overlay": {
+            "badge": "Step 4",
+            "text": "Searches German legal database",
+            "position": "top",
+            "highlight": "gesetze-im-internet.de"
+          }
+        },
+        {
+          "id": "step5-structure",
+          "type": "screen-recording",
+          "asset": "clip5-project-structure.mp4",
+          "duration": 5,
+          "overlay": {
+            "badge": "Step 5",
+            "text": "Creates tracking structure for 34 projects",
+            "position": "top"
+          }
+        },
+        {
+          "id": "step6-outline",
+          "type": "screen-recording",
+          "asset": "clip6-generate-outline.mp4",
+          "duration": 5,
+          "overlay": {
+            "badge": "Step 6",
+            "text": "Generates report outline from graph data",
+            "position": "top"
+          }
+        },
+        {
+          "id": "step7-search",
+          "type": "screen-recording",
+          "asset": "clip7-search-analyze.mp4",
+          "duration": 5,
+          "overlay": {
+            "badge": "Step 7",
+            "text": "Searches entities with source attribution",
+            "position": "top"
+          }
+        },
+        {
+          "id": "step8-graph-viz",
+          "type": "screen-recording",
+          "asset": "clip8-graph-complete.mp4",
+          "duration": 5,
+          "overlay": {
+            "badge": "Step 8",
+            "text": "Complete knowledge graph with citations",
+            "position": "top"
+          }
+        },
+        {
+          "id": "value-prop",
+          "type": "title-card",
+          "asset": "value-card.png",
+          "duration": 4,
+          "text": [
+            "✓ Every fact has a source",
+            "✓ Full audit trail",
+            "✓ No hallucinations",
+            "✓ Sovereign & compliant"
+          ],
+          "style": "checklist",
+          "background": "dark-accent"
+        },
+        {
+          "id": "outro",
+          "type": "title-card",
+          "asset": "outro-complete.png",
+          "duration": 3,
+          "text": [
+            "Senticor",
+            "Sovereign Intelligence Platform",
+            "senticor.runs.onstackit.cloud"
+          ],
+          "style": "brand-outro"
+        }
+      ],
+      "transitions": {
+        "type": "crossfade",
+        "duration": 0.4
+      },
+      "branding": {
+        "watermark": "logo-watermark.png",
+        "position": "bottom-right",
+        "opacity": 0.5,
+        "size": "small"
+      },
+      "audio": {
+        "music": "background-minimal.mp3",
+        "volume": 0.2,
+        "fadeIn": 1,
+        "fadeOut": 2
+      },
+      "textOverlays": {
+        "font": "Inter",
+        "size": 32,
+        "color": "#ffffff",
+        "backgroundColor": "rgba(10, 10, 10, 0.8)",
+        "padding": 16,
+        "animation": "fade-in"
+      }
+    },
+    "45s-fast-paced": {
+      "name": "Senticor Fast-Paced Demo - 45s",
+      "description": "Quick-cut demo showing key moments",
+      "duration": 45,
+      "platform": "linkedin",
+      "aspectRatio": "1:1",
+      "resolution": {
+        "width": 1080,
+        "height": 1080
+      },
+      "segments": [
+        {
+          "id": "intro",
+          "type": "title-card",
+          "asset": "intro-fast.png",
+          "duration": 2,
+          "text": ["Senticor in 45 seconds"],
+          "style": "bold-minimal"
+        },
+        {
+          "id": "montage-1",
+          "type": "screen-recording",
+          "asset": "clip1-project-start.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Complex government task",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-2",
+          "type": "screen-recording",
+          "asset": "clip2-ai-suggests-graph.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "AI creates knowledge graph",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-3",
+          "type": "screen-recording",
+          "asset": "clip3-fetch-data.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Fetches official documents",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-4",
+          "type": "screen-recording",
+          "asset": "clip4-legal-research.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Searches legal database",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-5",
+          "type": "screen-recording",
+          "asset": "clip5-project-structure.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Structures data",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-6",
+          "type": "screen-recording",
+          "asset": "clip6-generate-outline.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Generates outline",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-7",
+          "type": "screen-recording",
+          "asset": "clip7-search-analyze.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Searches with citations",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "montage-8",
+          "type": "screen-recording",
+          "asset": "clip8-graph-complete.mp4",
+          "duration": 4,
+          "overlay": {
+            "text": "Complete graph",
+            "position": "bottom"
+          }
+        },
+        {
+          "id": "key-point",
+          "type": "title-card",
+          "asset": "keypoint-card.png",
+          "duration": 3,
+          "text": [
+            "Every fact has a source",
+            "Full transparency"
+          ],
+          "style": "emphasis"
+        },
+        {
+          "id": "outro",
+          "type": "title-card",
+          "asset": "outro-fast.png",
+          "duration": 2,
+          "text": [
+            "Senticor",
+            "AI that shows its work"
+          ],
+          "style": "brand-minimal"
+        }
+      ],
+      "transitions": {
+        "type": "quick-cut",
+        "duration": 0.2
+      },
+      "pacing": "fast",
+      "energy": "high"
+    }
+  }
+}

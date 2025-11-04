@@ -1,0 +1,312 @@
+{
+  "recordingGuide": {
+    "60s-complete-story": {
+      "overview": {
+        "totalClips": 8,
+        "estimatedRecordingTime": "30-45 minutes",
+        "difficulty": "Moderate",
+        "prerequisites": [
+          "LibreChat running with KI-Referent agent",
+          "HIVE API at localhost:8000",
+          "MCP servers configured (honeycomb, rechtsinformationen, fetch)",
+          "Fresh LibreChat session (clean state)",
+          "Demo data prepared",
+          "Screen recorder ready (1920x1080, 30fps)"
+        ]
+      },
+      "clips": [
+        {
+          "id": "clip1-project-start",
+          "filename": "clip1-project-start.mp4",
+          "duration": "6s",
+          "description": "User describes the integration report project, AI responds proactively",
+          "keyMoments": [
+            "[0-2s] User types full prompt about integration report",
+            "[2-4s] User hits Enter, agent starts thinking",
+            "[4-6s] Agent responds with proactive suggestion to create honeycomb"
+          ],
+          "whatToShow": [
+            "Full prompt visible: 'Ich erstelle den Integrationsbericht Baden-Württemberg 2025...'",
+            "Agent's proactive response: 'Für einen Bericht mit 34 Projekten würde ich einen Wissensgraphen empfehlen'",
+            "Suggestion to create honeycomb visible"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)",
+            "theme": "Dark mode",
+            "zoom": "125%"
+          },
+          "cameraFocus": "Chat interface, full conversation visible",
+          "tips": [
+            "Keep prompt fully visible during recording",
+            "Show agent's complete response",
+            "Capture the proactive nature of the AI"
+          ]
+        },
+        {
+          "id": "clip2-ai-suggests-graph",
+          "filename": "clip2-ai-suggests-graph.mp4",
+          "duration": "5s",
+          "description": "AI calls create_honeycomb tool and confirms success",
+          "keyMoments": [
+            "[0-2s] MCP tool call visible: create_honeycomb",
+            "[2-3s] Tool execution",
+            "[3-5s] Success message: '✅ Wissensgraph erstellt!'"
+          ],
+          "whatToShow": [
+            "MCP tool panel showing 'create_honeycomb' being called",
+            "Parameters visible if possible",
+            "Success confirmation with checkmark",
+            "Follow-up question from AI"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          },
+          "cameraFocus": "Tool execution panel + chat response",
+          "tips": [
+            "Capture the MCP tool call clearly",
+            "Show the tool name prominently",
+            "End with success confirmation visible"
+          ]
+        },
+        {
+          "id": "clip3-fetch-data",
+          "filename": "clip3-fetch-data.mp4",
+          "duration": "6s",
+          "description": "AI fetches press release from official source URL",
+          "keyMoments": [
+            "[0-1s] User confirms: 'Ja, bitte lies die Pressemitteilung'",
+            "[1-3s] Fetch tool called with URL visible",
+            "[3-6s] Data extracted, projects listed with source URL"
+          ],
+          "whatToShow": [
+            "User's confirmation message",
+            "MCP 'fetch' tool being called",
+            "URL: sozialministerium.baden-wuerttemberg.de visible",
+            "Extracted data: '34 lokale Integrationsprojekte mit 1,8 Millionen Euro'",
+            "Example projects listed",
+            "Source attribution visible"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          },
+          "cameraFocus": "Tool execution + extracted data",
+          "highlight": "URL and source attribution are key",
+          "tips": [
+            "Make URL clearly visible",
+            "Show fetched data structure",
+            "Capture source attribution"
+          ]
+        },
+        {
+          "id": "clip4-legal-research",
+          "filename": "clip4-legal-research.mp4",
+          "duration": "6s",
+          "description": "AI searches German legal database for integration laws",
+          "keyMoments": [
+            "[0-1s] User asks: 'Welche Gesetze regeln Integration?'",
+            "[1-3s] 'deutsche_gesetze_suchen' tool called",
+            "[3-6s] Laws listed: SGB XII, AufenthG, IntG with URLs"
+          ],
+          "whatToShow": [
+            "User's question about laws",
+            "MCP 'deutsche_gesetze_suchen' tool",
+            "Legal database search results",
+            "Laws with gesetze-im-internet.de URLs",
+            "Specific paragraphs: §43, §44, §44a",
+            "Agent suggesting to add to graph"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          },
+          "cameraFocus": "Legal search results with official URLs",
+          "highlight": "gesetze-im-internet.de domain is key trust signal",
+          "tips": [
+            "Show official legal database URL",
+            "Capture multiple law references",
+            "Show structured legal citations"
+          ]
+        },
+        {
+          "id": "clip5-project-structure",
+          "filename": "clip5-project-structure.mp4",
+          "duration": "5s",
+          "description": "AI creates tracking structure for all 34 projects",
+          "keyMoments": [
+            "[0-2s] User explains tracking needs",
+            "[2-4s] AI proposes entity structure",
+            "[4-5s] batch_add_entities tool called for all projects"
+          ],
+          "whatToShow": [
+            "User's tracking requirements",
+            "AI's structured approach",
+            "Entity schema: Zielerreichung, Kennzahlen, Herausforderungen, Best Practices",
+            "Batch operation for 34 projects",
+            "Confirmation of entities created"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          },
+          "cameraFocus": "Structured data model + batch operation",
+          "tips": [
+            "Show the schema/structure clearly",
+            "Capture the batch operation scale (34 projects)",
+            "Highlight systematic approach"
+          ]
+        },
+        {
+          "id": "clip6-generate-outline",
+          "filename": "clip6-generate-outline.mp4",
+          "duration": "5s",
+          "description": "AI generates report outline based on knowledge graph",
+          "keyMoments": [
+            "[0-1s] User requests: 'Erstelle eine Gliederung'",
+            "[1-3s] AI analyzes graph structure",
+            "[3-5s] Outline generated with 6 chapters + appendix"
+          ],
+          "whatToShow": [
+            "User's request for outline",
+            "AI retrieving graph data",
+            "Generated outline structure:",
+            "  1. Einleitung",
+            "  2. Rechtliche Grundlagen",
+            "  3. Förderprogramm",
+            "  4. Projektübersicht",
+            "  5. Ergebnisse",
+            "  6. Ausblick",
+            "Based on actual graph contents"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          },
+          "cameraFocus": "Generated outline structure",
+          "tips": [
+            "Show complete outline",
+            "Highlight data-driven generation",
+            "Capture hierarchical structure"
+          ]
+        },
+        {
+          "id": "clip7-search-analyze",
+          "filename": "clip7-search-analyze.mp4",
+          "duration": "5s",
+          "description": "User searches for specific projects, AI returns results with sources",
+          "keyMoments": [
+            "[0-1s] User: 'Finde alle Projekte mit Ehrenamt'",
+            "[1-3s] search_entities tool called",
+            "[3-5s] Results shown with source attribution"
+          ],
+          "whatToShow": [
+            "Search query",
+            "MCP 'search_entities' tool",
+            "Search results with matching projects",
+            "Each result showing source URL and date",
+            "Graph visualization link offered"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          },
+          "cameraFocus": "Search results with source citations",
+          "highlight": "Every result has traceable source",
+          "tips": [
+            "Show search query clearly",
+            "Capture source attribution for each result",
+            "Highlight traceability"
+          ]
+        },
+        {
+          "id": "clip8-graph-complete",
+          "filename": "clip8-graph-viz.mp4",
+          "duration": "5s",
+          "description": "HIVE graph visualization showing complete knowledge graph with all entities",
+          "keyMoments": [
+            "[0-2s] Browser navigates to localhost:8000",
+            "[2-4s] Full honeycomb graph loads with nodes",
+            "[4-5s] Pan or zoom showing entity connections"
+          ],
+          "whatToShow": [
+            "HIVE UI at localhost:8000",
+            "Complete knowledge graph with:",
+            "  - Ministry entity (center)",
+            "  - 34 project nodes",
+            "  - Legal paragraph nodes",
+            "  - Organization nodes",
+            "  - Connections between entities",
+            "Different colors for entity types",
+            "Node labels visible"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)",
+            "source": "http://localhost:8000"
+          },
+          "cameraFocus": "Full graph visualization",
+          "tips": [
+            "Ensure all nodes are rendered",
+            "Show visual complexity (many entities)",
+            "Slight movement/zoom for dynamism",
+            "Capture different entity colors"
+          ]
+        }
+      ],
+      "postProduction": {
+        "titleCards": [
+          {
+            "type": "intro",
+            "text": ["AI That Shows Its Work", "Senticor Demo"],
+            "duration": 3,
+            "style": "bold with amber accent"
+          },
+          {
+            "type": "problem",
+            "text": ["The Challenge:", "34 Integration Projects", "Legal Research Required", "Full Audit Trail Needed"],
+            "duration": 3,
+            "style": "problem highlight"
+          },
+          {
+            "type": "value",
+            "text": ["✓ Every fact has a source", "✓ Full audit trail", "✓ No hallucinations", "✓ Sovereign & compliant"],
+            "duration": 4,
+            "style": "checklist with icons"
+          },
+          {
+            "type": "outro",
+            "text": ["Senticor", "Sovereign Intelligence Platform", "senticor.runs.onstackit.cloud"],
+            "duration": 3,
+            "style": "brand outro"
+          }
+        ],
+        "textOverlays": [
+          { "clip": 1, "text": "Step 1: User describes complex task", "badge": "Step 1" },
+          { "clip": 2, "text": "AI proactively creates knowledge graph", "badge": "Step 2" },
+          { "clip": 3, "text": "Fetches press release from official source", "badge": "Step 3", "highlight": "URL citation" },
+          { "clip": 4, "text": "Searches German legal database", "badge": "Step 4", "highlight": "gesetze-im-internet.de" },
+          { "clip": 5, "text": "Creates tracking structure for 34 projects", "badge": "Step 5" },
+          { "clip": 6, "text": "Generates report outline from graph data", "badge": "Step 6" },
+          { "clip": 7, "text": "Searches entities with source attribution", "badge": "Step 7" },
+          { "clip": 8, "text": "Complete knowledge graph with citations", "badge": "Step 8" }
+        ],
+        "branding": {
+          "watermark": "Senticor logo, bottom-right, 50% opacity",
+          "colors": "Dark theme (#0a0a0a) with amber accents (#fef3c7)",
+          "transitions": "Crossfade 0.4s between clips"
+        }
+      },
+      "storyNarrative": "This demo tells the complete story: From a government worker facing a complex documentation task, through AI's proactive assistance, multiple tool integrations (fetch, legal search, knowledge graph), to a complete traceable solution. Every step emphasizes transparency, source attribution, and sovereign data handling."
+    }
+  }
+}

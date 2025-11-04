@@ -1,0 +1,93 @@
+{
+  "recordingGuide": {
+    "15s-teaser": {
+      "clips": [
+        {
+          "id": "clip1-user-prompt",
+          "filename": "clip1-user-prompt.mp4",
+          "duration": "3s",
+          "description": "User typing the initial prompt",
+          "keyMoments": [
+            "Show LibreChat interface (dark theme)",
+            "Zoom to 125% for text readability",
+            "User types: 'Ich erstelle den Integrationsbericht Baden-Württemberg 2025...'",
+            "Show first few lines of prompt clearly",
+            "End when user hits Enter"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)",
+            "theme": "Dark mode",
+            "zoom": "125%"
+          },
+          "tips": [
+            "Keep mouse movements smooth",
+            "Pause 1s before typing",
+            "Type at natural pace (not too fast)",
+            "Ensure text is crisp and readable"
+          ]
+        },
+        {
+          "id": "clip2-honeycomb-create",
+          "filename": "clip2-honeycomb-create.mp4",
+          "duration": "3s",
+          "description": "Agent creates honeycomb proactively",
+          "keyMoments": [
+            "Show agent response appearing",
+            "Highlight: 'Ich erstelle dir einen Honeycomb...'",
+            "Show MCP tool call: create_honeycomb",
+            "Show success message: '✅ Wissensgraph erstellt!'"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          }
+        },
+        {
+          "id": "clip3-tools-in-action",
+          "filename": "clip3-tools-in-action.mp4",
+          "duration": "3s",
+          "description": "MCP tools fetching data",
+          "keyMoments": [
+            "Show multiple tool calls happening",
+            "Highlight: fetch URL + deutsche_gesetze_suchen",
+            "Show data being extracted",
+            "Quick glimpse of entities being added"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)"
+          }
+        },
+        {
+          "id": "clip4-graph-viz",
+          "filename": "clip4-graph-viz.mp4",
+          "duration": "2s",
+          "description": "Final knowledge graph visualization",
+          "keyMoments": [
+            "Show HIVE graph visualization at localhost:8000",
+            "Display complete honeycomb with nodes",
+            "Pan slightly to show connections"
+          ],
+          "technicalSpecs": {
+            "resolution": "1920x1080",
+            "fps": 30,
+            "format": "MP4 (H.264)",
+            "source": "http://localhost:8000"
+          }
+        }
+      ],
+      "setupChecklist": [
+        "[ ] LibreChat running with KI-Referent agent",
+        "[ ] HIVE API running at localhost:8000",
+        "[ ] MCP servers configured",
+        "[ ] Dark theme enabled",
+        "[ ] Zoom set to 125%",
+        "[ ] Screen recording software ready"
+      ]
+    }
+  }
+}

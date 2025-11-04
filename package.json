@@ -1,0 +1,55 @@
+{
+  "name": "senticor-video-generator",
+  "version": "1.0.0",
+  "description": "Asset-driven video generator for Senticor LinkedIn demos",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "check-assets": "tsx src/cli/check-assets.ts",
+    "generate-plan": "tsx src/cli/generate-recording-plan.ts",
+    "extract-brand": "tsx src/cli/extract-brand.ts",
+    "generate-titles": "tsx src/generators/title-card-generator.ts",
+    "compose": "tsx src/composers/demo-composer.ts",
+    "compose-simple": "tsx src/composers/simple-composer.ts",
+    "compose-shotstack": "tsx src/composers/shotstack-composer.ts",
+    "setup-shotstack": "tsx src/cli/setup-shotstack.ts",
+    "test:e2e:shotstack": "tsx src/test/shotstack-e2e.test.ts",
+    "test:e2e:shotstack:fixtures": "tsx src/test/shotstack-e2e-with-fixtures.test.ts",
+    "test:e2e:shotstack:automated": "tsx src/test/shotstack-e2e-automated.test.ts",
+    "preview": "tsx src/cli/preview.ts",
+    "export": "tsx src/exporters/index.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "video",
+    "linkedin",
+    "demo",
+    "senticor"
+  ],
+  "author": "Senticor",
+  "license": "MIT",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "canvas": "^2.11.2",
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "dotenv": "^17.2.3",
+    "fluent-ffmpeg": "^2.1.2",
+    "form-data": "^4.0.4",
+    "inquirer": "^9.2.0",
+    "ora": "^7.0.1",
+    "puppeteer": "^21.0.0",
+    "shotstack-sdk": "^0.2.9"
+  },
+  "devDependencies": {
+    "@ngrok/ngrok": "^1.5.2",
+    "@types/express": "^5.0.5",
+    "@types/fluent-ffmpeg": "^2.1.24",
+    "@types/node": "^20.0.0",
+    "express": "^5.1.0",
+    "jest": "^29.7.0",
+    "ngrok": "^4.3.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
